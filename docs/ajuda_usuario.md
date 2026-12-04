@@ -1,6 +1,6 @@
 # Ajuda — CSColetor Manager
 
-> Documentação da versão: 26.10.14 rev. 2
+> Documentação da versão: 26.10.16 rev. 1
 
 Este guia explica as rotinas do CSColetor Manager: para que servem e como usar.
 

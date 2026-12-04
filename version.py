@@ -1,2 +1,2 @@
-VERSION = "26.10.14 rev. 2"
-BUILD = "26.10.14"
+VERSION = "26.10.16 rev. 1"
+BUILD = "26.10.16"

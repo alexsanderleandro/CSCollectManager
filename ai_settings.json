@@ -2,7 +2,7 @@
   "provider": "openai",
   "providers": {
     "openai": {
-      "token": "gAAAAABqz8eIobIdgrh2TBR7lHumUshmrtWdymeKqmc2230TRKK49BLvzP17Ez3hOQY5BBj0bVphLcmOQosvDwImUySik-_dBqbqgDaAD2krOU-ECKtZvw5p0aoxCby70h8LAx1TkLii65BRGvee9qaLmwdusFxCrTjNHEL_FcClg69BJ3g753h1sK7FhWVXoLYRiUIXvtmjr716_aKRCiN86gLxYAxR8_w2wwSsIXhqgg9Ji_bBOCO_T6r3npDw4tMdBH-erQh03xkkZUaHa979Qq3x82-VPeQREWPjgpvkpw-PEpC2iPU=",
+      "token": "gAAAAABq27XhkCvyJMCneFGb1aTAeRdahqm3DkCZylgJ21sKeTy9LE0WzHqc_pybNXL8IZZxkhyf0oKEDEBEknZpVHqbkfko1tsUC5n76LAQFQQ4sq97K3QDiT6b2gZxj2_VsxEY1zK35IG-b7v7Es2gYe9ja54Zqtbh9_i3amu6EHZE5ENI1n71fqV78csTpe36hRtOKRfwhGkzLggW3rmadflkFZ8KH0l2VqsRLi_iKTZPIqbaMw13dAuBr07Zi_Uze4JPcd8Yh3qvVj4VP1xQaNPaxVoTHolcGPaytqERYNQe-TFQOn4=",
       "model": "gpt-5-mini"
     },
     "anthropic": {
