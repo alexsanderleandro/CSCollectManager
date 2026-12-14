@@ -330,7 +330,7 @@ class ConnectionWorker(QThread):
 
 
 class LicencaOnlineWorker(QThread):
-    """Worker para sincronizar a licença online (Neon, via CSCollectAPI) em
+    """Worker para sincronizar a licença online (Neon, via CSAPI) em
     background, sem travar a UI — a checagem online (no máximo uma por dia,
     ver `services/licenca_online.py`) pode levar até 60s na primeira
     verificação do dia (ex.: cold start do servidor no Render).

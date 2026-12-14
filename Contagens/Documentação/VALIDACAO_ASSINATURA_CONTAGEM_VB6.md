@@ -39,7 +39,7 @@ O `.sig` carrega **duas assinaturas independentes, com propósitos diferentes**:
 
 | Campo | Algoritmo | Para quê | O ERP usa? |
 |---|---|---|---|
-| `assinatura` | HMAC-SHA256 (chave = token da licença) | Provar para a CSCollectAPI que o upload veio de um aparelho ativado | **Não** |
+| `assinatura` | HMAC-SHA256 (chave = token da licença) | Provar para a CSAPI que o upload veio de um aparelho ativado | **Não** |
 | `assinatura_rsa` | RSA-2048 / PKCS#1 v1.5 / SHA-256 | Provar que o `.db` é genuíno, offline | **Sim — é esta** |
 
 **Ignore o campo `assinatura` (HMAC).** Ele usa uma chave simétrica que o ERP
@@ -701,6 +701,6 @@ adulterado (§7.2) é recusado, está funcionando como deveria.
 - Arquivos de exemplo da seção 7:
   `CONTAGEM_1_014_04671382000136_040920261100.zip`
   (válido) e `..._040920261100A.zip` (adulterado)
-- Chave pública em PEM: `CSCollectAPI/docs/export_db_public_key.pem`
-- Validação feita pela CSCollectAPI (campo HMAC, não usado pelo ERP):
-  `CSCollectAPI/docs/VALIDACAO_ASSINATURA_SIG.md`
+- Chave pública em PEM: `CSAPI/docs/export_db_public_key.pem`
+- Validação feita pela CSAPI (campo HMAC, não usado pelo ERP):
+  `CSAPI/docs/VALIDACAO_ASSINATURA_SIG.md`

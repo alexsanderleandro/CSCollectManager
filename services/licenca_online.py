@@ -1,13 +1,13 @@
 """
 licenca_online.py
 ==================
-Verificação de licença online contra o CSCollectAPI (Neon, tabela `clientes`),
+Verificação de licença online contra o CSAPI (Neon, tabela `clientes`),
 substituindo a verificação HMAC local que existia em `cscollectmanager_verify.py`.
 
 Fluxo:
 - `sincronizar_licenca()`: no máximo uma vez por dia (mesma regra do app
   coletor CSCollect, para manter consistência), consulta `GET /licenca/{cnpj}`
-  no CSCollectAPI. Se responder, atualiza `validade`/`tipo_licenca` no `.key`
+  no CSAPI. Se responder, atualiza `validade`/`tipo_licenca` no `.key`
   local (únicos campos regravados — o restante do arquivo, incluindo dados
   de conexão com o ERP, não é tocado), e grava a liberação do dia via
   `AppConfig.set_ultima_verificacao_licenca_online`. Se já verificou hoje,
@@ -191,7 +191,7 @@ def consultar_licenca_online(
 
 
 def sincronizar_licenca(caminho_key: Optional[str] = None, forcar: bool = False) -> Dict[str, Any]:
-    """Sincroniza o `.key` local com o Neon (via CSCollectAPI) e retorna o
+    """Sincroniza o `.key` local com o Neon (via CSAPI) e retorna o
     payload efetivo a ser usado pelo app, no mesmo formato que
     `cscollectmanager_verify.load_and_verify_file()` retornava (`validade`,
     `tipo_licenca`, `sql_servidor`, `sql_banco`, `cnpjs`, `nome_cliente`,

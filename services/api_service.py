@@ -8,7 +8,7 @@ Endpoint utilizado:
   Header: Authorization: <token>
   Body:   multipart/form-data  →  file=<arquivo.zip>
 
-Referência: https://github.com/alexsanderleandro/CSCollectAPI
+Referência: https://github.com/alexsanderleandro/CSAPI
 """
 
 import os

@@ -13,7 +13,7 @@ Esquema: envelope híbrido AES-256-GCM (dados) + RSA-OAEP-SHA256 (chave AES) —
 ver `CSCollect/security/metrics_encryption.py` para o lado que gera o arquivo.
 A chave privada usada aqui (`metrics_private_key.pem`, neste mesmo diretório)
 é distinta da chave de assinatura do `.db` (ver `export_db_public_key.pem` em
-CSCollectAPI/docs) — uma é para confidencialidade, a outra para autenticidade.
+CSAPI/docs) — uma é para confidencialidade, a outra para autenticidade.
 """
 import base64
 import json
